@@ -214,5 +214,7 @@ dms-project/
 ├── transport_network.py   # Complete project script (graph, max-flow, min-cut, Hamiltonian/TSP, plot)
 ├── network.png            # Generated graph visualization with red min-cut bottleneck edges
 ├── README.md              # Project documentation, setup, and demo guide
+├── docs/
+│   └── presenting pointsscript .md  # Presentation script (Zash & Ujwal), output snapshots, and line-by-line code guide
 └── .gitignore             # Ignores Python cache and virtual environments
 ```
