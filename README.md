@@ -1,4 +1,4 @@
-# Transport Networks in Graph Theory — Mysuru to Hubballi
+# Transport Networks in Graph Theory Mysuru to Hubballi
 
 A lightweight, single-script Python prototype for our **Discrete Mathematics (DMS)** mini project on **Transport Networks in Graph Theory**.
 
